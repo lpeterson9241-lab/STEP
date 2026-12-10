@@ -1,0 +1,5 @@
+{
+  "pitch_x_um": 5.0,
+  "pitch_y_um": 5.0,
+  "model": "ideal full-fill rectangular pixel; presampled, no aliasing or diffusion"
+}

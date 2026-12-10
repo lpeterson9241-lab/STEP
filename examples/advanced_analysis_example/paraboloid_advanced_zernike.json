@@ -1,0 +1,184 @@
+{
+  "status": "ok",
+  "basis": "real area-normalized annular radial QR; explicit (n,m,angular) labels; not Zemax indexing",
+  "order": 6,
+  "epsilon": 0.0,
+  "radius_fraction": 1.0,
+  "samples": 3465,
+  "rank": 28,
+  "condition_number": 1.5473118233164536,
+  "residual_rms_waves": 0.0,
+  "input_rms_waves": 0.0,
+  "valid_annulus_fraction": 0.9558620689655173,
+  "coefficients": [
+    {
+      "n": 0,
+      "m": 0,
+      "angular": "radial",
+      "waves": 0.0
+    },
+    {
+      "n": 1,
+      "m": 1,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 1,
+      "m": 1,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 2,
+      "m": 0,
+      "angular": "radial",
+      "waves": 0.0
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 3,
+      "m": 1,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 3,
+      "m": 1,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 3,
+      "m": 3,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 3,
+      "m": 3,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 4,
+      "m": 0,
+      "angular": "radial",
+      "waves": 0.0
+    },
+    {
+      "n": 4,
+      "m": 2,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 4,
+      "m": 2,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 4,
+      "m": 4,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 4,
+      "m": 4,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 5,
+      "m": 1,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 5,
+      "m": 1,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 5,
+      "m": 3,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 5,
+      "m": 3,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 5,
+      "m": 5,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 5,
+      "m": 5,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 6,
+      "m": 0,
+      "angular": "radial",
+      "waves": 0.0
+    },
+    {
+      "n": 6,
+      "m": 2,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 6,
+      "m": 2,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 6,
+      "m": 4,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 6,
+      "m": 4,
+      "angular": "sin",
+      "waves": 0.0
+    },
+    {
+      "n": 6,
+      "m": 6,
+      "angular": "cos",
+      "waves": 0.0
+    },
+    {
+      "n": 6,
+      "m": 6,
+      "angular": "sin",
+      "waves": 0.0
+    }
+  ],
+  "wavelength_um": 0.55
+}
