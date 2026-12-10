@@ -1,0 +1,1 @@
+Actual headless run of the native Cassegrain reference: on-axis, 0.55 um, 65 pupil samples, 5 um detector pitch. PNGs and metadata are examples of simulated results, not flight data. Regenerate full HDF5 with imaging_cli --reference cassegrain --output NEW_EMPTY_DIRECTORY --plots.

@@ -1,0 +1,56 @@
+{
+  "name": "signature",
+  "normalization": "unit_sum",
+  "array_order": "yx",
+  "settings": {
+    "wavelength_um": 0.55,
+    "field_xy_deg": [
+      0.0,
+      0.0
+    ],
+    "pupil_samples": 33,
+    "fft_padding": 4,
+    "pixel_pitch_um": 5.0,
+    "prf_pixels": 65,
+    "launch_sign": -1,
+    "entrance_diameter_mm": null,
+    "entrance_obscuration_mm": 0.0,
+    "focus_offset_mm": 0.0,
+    "allow_ideal_filter": false,
+    "max_ray_overlays": 60
+  },
+  "psf_sample_spacing_um": 0.7274967693820997,
+  "prf_pixel_pitch_um": 5.0,
+  "prf_crop_energy_fraction": 1.0000000000000002,
+  "project_sha256": "ee27c6acf752fbffb43d55e69b09e6595b1e55127476d32b412402f3dac85b32",
+  "warnings": [
+    "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
+    "Mechanical CAD, baffles, spiders, unlisted surfaces, ghosts and stray light are not traced. Entrance obstruction is explicit.",
+    "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
+    "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput."
+  ],
+  "files": {
+    "h5": {
+      "path": "signature.h5",
+      "datasets": [
+        "psf",
+        "prf"
+      ]
+    },
+    "npy": {
+      "psf": "signature_psf.npy",
+      "prf": "signature_prf.npy"
+    },
+    "npz": {
+      "path": "signature.npz",
+      "datasets": [
+        "psf",
+        "prf"
+      ]
+    },
+    "csv": {
+      "psf": "signature_psf.csv",
+      "prf": "signature_prf.csv"
+    }
+  }
+}

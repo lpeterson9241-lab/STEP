@@ -1,0 +1,578 @@
+{
+  "name": "OPIR infrared payload \u2014 conceptual",
+  "units": "mm",
+  "schema_version": 1,
+  "components": [
+    {
+      "id": "4e7e82432548",
+      "name": "Spacecraft bus",
+      "kind": "assembly",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "params": {},
+      "material": "Unspecified",
+      "coating": "Unspecified",
+      "cad_file": "",
+      "parent_id": null,
+      "surface_properties": {},
+      "metadata": {}
+    },
+    {
+      "id": "3abbd8219bb2",
+      "name": "Infrared optical payload",
+      "kind": "assembly",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        450.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "params": {},
+      "material": "Unspecified",
+      "coating": "Unspecified",
+      "cad_file": "",
+      "parent_id": "4e7e82432548",
+      "surface_properties": {},
+      "metadata": {}
+    },
+    {
+      "id": "05848d0d0b90",
+      "name": "Optical bench",
+      "kind": "assembly",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "params": {},
+      "material": "Unspecified",
+      "coating": "Unspecified",
+      "cad_file": "",
+      "parent_id": "3abbd8219bb2",
+      "surface_properties": {},
+      "metadata": {}
+    },
+    {
+      "id": "fe40cd8e188d",
+      "name": "Primary IR mirror",
+      "kind": "mirror",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "params": {
+        "diameter": 300,
+        "radius": 1000,
+        "conic": -1,
+        "hole_diameter": 60,
+        "substrate_thickness": 5.0,
+        "a4": 0.0,
+        "a6": 0.0,
+        "a8": 0.0,
+        "a10": 0.0,
+        "a12": 0.0
+      },
+      "material": "Glass",
+      "coating": "Aluminum reflective",
+      "cad_file": "",
+      "parent_id": "05848d0d0b90",
+      "surface_properties": {},
+      "metadata": {}
+    },
+    {
+      "id": "d1c280d63728",
+      "name": "Secondary IR mirror",
+      "kind": "mirror",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        390.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "params": {
+        "diameter": 95,
+        "radius": 273.1868131868132,
+        "conic": -2.2008211568651133,
+        "hole_diameter": 0,
+        "substrate_thickness": 5.0,
+        "a4": 0.0,
+        "a6": 0.0,
+        "a8": 0.0,
+        "a10": 0.0,
+        "a12": 0.0
+      },
+      "material": "Glass",
+      "coating": "Aluminum reflective",
+      "cad_file": "",
+      "parent_id": "05848d0d0b90",
+      "surface_properties": {},
+      "metadata": {}
+    },
+    {
+      "id": "ca1fa445f144",
+      "name": "Optical enclosure",
+      "kind": "housing",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "params": {
+        "outer_diameter": 332,
+        "inner_diameter": 320,
+        "length": 550
+      },
+      "material": "Aluminum 6061 (placeholder)",
+      "coating": "Low reflectance IR coating (data required)",
+      "cad_file": "",
+      "parent_id": "05848d0d0b90",
+      "surface_properties": {},
+      "metadata": {}
+    },
+    {
+      "id": "6279f1a8d220",
+      "name": "Primary baffle",
+      "kind": "baffle",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        95.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "params": {
+        "outer_diameter": 70,
+        "inner_diameter": 63,
+        "length": 215
+      },
+      "material": "Aluminum",
+      "coating": "Black absorbing (placeholder)",
+      "cad_file": "",
+      "parent_id": "05848d0d0b90",
+      "surface_properties": {},
+      "metadata": {}
+    },
+    {
+      "id": "fb325af0a5e2",
+      "name": "Cold shield",
+      "kind": "housing",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        -130.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "params": {
+        "outer_diameter": 52,
+        "inner_diameter": 42,
+        "length": 90
+      },
+      "material": "Aluminum",
+      "coating": "Cold shield IR black (BRDF required)",
+      "cad_file": "",
+      "parent_id": "05848d0d0b90",
+      "surface_properties": {},
+      "metadata": {}
+    },
+    {
+      "id": "b395880578c2",
+      "name": "Infrared focal plane",
+      "kind": "detector",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        -175.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "params": {
+        "diameter": 27.3,
+        "thickness": 2,
+        "pixel_pitch_um": 15.0,
+        "pixels_x": 1280,
+        "pixels_y": 1024
+      },
+      "material": "Silicon",
+      "coating": "Unspecified",
+      "cad_file": "",
+      "parent_id": "05848d0d0b90",
+      "surface_properties": {},
+      "metadata": {
+        "temperature_K": 80.0,
+        "spectral_band_um": [
+          3.0,
+          5.0
+        ],
+        "detector_response": "user_data_required"
+      }
+    },
+    {
+      "id": "fbdf7a06eaf8",
+      "name": "Entrance aperture",
+      "kind": "aperture",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        550.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "params": {
+        "diameter": 300
+      },
+      "material": "Unspecified",
+      "coating": "Unspecified",
+      "cad_file": "",
+      "parent_id": "05848d0d0b90",
+      "surface_properties": {},
+      "metadata": {}
+    },
+    {
+      "id": "c5a2c4390c2a",
+      "name": "Spacecraft bus envelope",
+      "kind": "housing",
+      "enabled": true,
+      "position": [
+        0.0,
+        0.0,
+        -250.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "params": {
+        "outer_diameter": 550,
+        "inner_diameter": 535,
+        "length": 420
+      },
+      "material": "Aluminum",
+      "coating": "Black absorbing (placeholder)",
+      "cad_file": "",
+      "parent_id": "4e7e82432548",
+      "surface_properties": {},
+      "metadata": {}
+    }
+  ],
+  "links": [
+    {
+      "source_id": "fe40cd8e188d",
+      "source_param": "diameter",
+      "target_id": "ca1fa445f144",
+      "target_param": "inner_diameter",
+      "scale": 1,
+      "offset": 20
+    },
+    {
+      "source_id": "fe40cd8e188d",
+      "source_param": "diameter",
+      "target_id": "ca1fa445f144",
+      "target_param": "outer_diameter",
+      "scale": 1,
+      "offset": 32
+    },
+    {
+      "source_id": "fe40cd8e188d",
+      "source_param": "diameter",
+      "target_id": "fbdf7a06eaf8",
+      "target_param": "diameter",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "constraints": [
+    {
+      "type": "axial_gap",
+      "source_id": "fe40cd8e188d",
+      "target_id": "d1c280d63728",
+      "gap_mm": 390
+    },
+    {
+      "type": "axial_gap",
+      "source_id": "fb325af0a5e2",
+      "target_id": "b395880578c2",
+      "gap_mm": -45
+    }
+  ],
+  "material_library": {
+    "Fused silica": {
+      "category": "optical substrate",
+      "status": "published_reference_not_lot_certified",
+      "source": "I. H. Malitson, JOSA 55, 1205 (1965); refractiveindex.info SiO2/Malitson (CC0)",
+      "source_url": "https://refractiveindex.info/?book=SiO2&page=Malitson&shelf=main",
+      "source_temperature_K": 293.0,
+      "dispersion": {
+        "type": "sellmeier_1",
+        "wavelength_range_um": [
+          0.21,
+          3.71
+        ],
+        "B": [
+          0.6961663,
+          0.4079426,
+          0.8974794
+        ],
+        "C_um": [
+          0.0684043,
+          0.1162414,
+          9.896161
+        ]
+      },
+      "note": "Formula valid to 3.71 \u00b5m per original 1965 paper. No extinction coefficient supplied."
+    },
+    "Silicon": {
+      "category": "infrared optical material",
+      "status": "published_reference_not_lot_certified",
+      "source": "C. D. Salzberg and J. J. Villa, JOSA 47, 244 (1957); refractiveindex.info Si/Salzberg (CC0)",
+      "source_url": "https://refractiveindex.info/?book=Si&page=Salzberg&shelf=main",
+      "source_temperature_K": 299.0,
+      "dispersion": {
+        "type": "sellmeier_1",
+        "wavelength_range_um": [
+          1.36,
+          11.0
+        ],
+        "B": [
+          10.6684293,
+          0.0030434748,
+          1.54133408
+        ],
+        "C_um": [
+          0.301516485,
+          1.13475115,
+          1104.0
+        ]
+      },
+      "note": "n-only bulk crystalline Si formula at 26 \u00b0C; extinction must be supplied separately."
+    },
+    "Zinc selenide": {
+      "category": "infrared optical material",
+      "status": "published_reference_not_lot_certified",
+      "source": "J. Connolly et al., Proc. SPIE 181, 141 (1979); B. Tatian, Appl. Opt. 23, 4477 (1984); refractiveindex.info ZnSe/Connolly (CC0)",
+      "source_url": "https://refractiveindex.info/?book=ZnSe&page=Connolly&shelf=main",
+      "source_temperature_K": 296.0,
+      "dispersion": {
+        "type": "sellmeier_1",
+        "wavelength_range_um": [
+          0.54,
+          18.2
+        ],
+        "B": [
+          4.45813734,
+          0.467216334,
+          2.8956629
+        ],
+        "C_um": [
+          0.200859853,
+          0.391371166,
+          47.1362108
+        ]
+      },
+      "note": "n-only CVD ZnSe formula at 23 \u00b0C; absorption is not provided."
+    },
+    "Calcium fluoride": {
+      "category": "optical material",
+      "status": "published_reference_not_lot_certified",
+      "source": "I. H. Malitson, Applied Optics 2, 1103 (1963); refractiveindex.info CaF2/Malitson (CC0)",
+      "source_url": "https://refractiveindex.info/?book=CaF2&page=Malitson&shelf=main",
+      "source_temperature_K": 297.0,
+      "dispersion": {
+        "type": "sellmeier_1",
+        "wavelength_range_um": [
+          0.23,
+          9.7
+        ],
+        "B": [
+          0.5675888,
+          0.4710914,
+          3.8484723
+        ],
+        "C_um": [
+          0.050263605,
+          0.1003909,
+          34.64904
+        ]
+      },
+      "note": "n-only CaF2 formula at ~24 \u00b0C; check index reference medium and crystal grade."
+    },
+    "Germanium": {
+      "category": "infrared optical material",
+      "status": "manufacturer_reference_not_lot_certified",
+      "source": "Crystran, Handbook of Infra-Red and Ultra-Violet Optical Materials (2023); refractiveindex.info specs/crystran/optical/Ge.yml (CC0)",
+      "source_url": "https://refractiveindex.info/database/data/specs/crystran/optical/Ge.yml",
+      "source_temperature_K": 293.0,
+      "refractive_index_samples": [
+        {
+          "wavelength_um": 2.058,
+          "n": 4.102
+        },
+        {
+          "wavelength_um": 2.153,
+          "n": 4.0919
+        },
+        {
+          "wavelength_um": 2.313,
+          "n": 4.0786
+        },
+        {
+          "wavelength_um": 2.437,
+          "n": 4.0708
+        },
+        {
+          "wavelength_um": 2.577,
+          "n": 4.0609
+        },
+        {
+          "wavelength_um": 2.714,
+          "n": 4.0562
+        },
+        {
+          "wavelength_um": 2.998,
+          "n": 4.0452
+        },
+        {
+          "wavelength_um": 3.303,
+          "n": 4.0369
+        },
+        {
+          "wavelength_um": 4.258,
+          "n": 4.0216
+        },
+        {
+          "wavelength_um": 4.866,
+          "n": 4.017
+        },
+        {
+          "wavelength_um": 6.238,
+          "n": 4.0094
+        },
+        {
+          "wavelength_um": 8.66,
+          "n": 4.0043
+        },
+        {
+          "wavelength_um": 9.72,
+          "n": 4.0034
+        },
+        {
+          "wavelength_um": 11.04,
+          "n": 4.0026
+        },
+        {
+          "wavelength_um": 12.0,
+          "n": 4.0023
+        },
+        {
+          "wavelength_um": 13.02,
+          "n": 4.0021
+        }
+      ],
+      "density_kg_m3": 5330.0,
+      "cte_per_K": 6.1e-06,
+      "thermal_conductivity_W_mK": 58.62,
+      "youngs_modulus_Pa": 102700000000.0,
+      "note": "Manufacturer handbook n samples; k is not combined with n here because absorption is wavelength dependent. Do not assume k=0."
+    }
+  },
+  "coating_library": {},
+  "metadata": {
+    "purpose": "optomechanical authoring; no optical performance verified",
+    "operating_profiles": {
+      "Cryogenic detector concept": {
+        "reference_temperature_K": 293.15,
+        "default_temperature_K": 293.15,
+        "component_overrides": {
+          "b395880578c2": {
+            "temperature_K": 80.0
+          },
+          "fb325af0a5e2": {
+            "temperature_K": 80.0
+          }
+        }
+      }
+    },
+    "optical_sequence": {
+      "component_ids": [
+        "fbdf7a06eaf8",
+        "fe40cd8e188d",
+        "d1c280d63728",
+        "b395880578c2"
+      ],
+      "wavelengths_um": [
+        3.0,
+        4.0,
+        5.0
+      ],
+      "field_angles_deg": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "stop_component_id": "fbdf7a06eaf8"
+    },
+    "native_imaging_defaults": {
+      "launch_sign": -1,
+      "entrance_obscuration_mm": 95,
+      "pixel_pitch_um": 15.0
+    },
+    "warning": "Ideal on-axis educational prescription. Mechanical occultation, coatings, off-axis correction and flight performance are not qualified.",
+    "note": "Ideal on-axis educational geometry; spectral response, thermal background and coatings need independent verification."
+  }
+}

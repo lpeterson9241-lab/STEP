@@ -1,0 +1,516 @@
+[
+  {
+    "template": "Cassegrain concept \u2014 illustrative",
+    "path": "saved",
+    "wavelength_um": 0.55,
+    "pupil_samples": 33,
+    "detector_clear_fraction": 1.0,
+    "stages": [
+      {
+        "surface": "Entrance aperture / aperture",
+        "survivors": 700,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {
+          "Central baffle [98f647859783]": 0,
+          "Outer telescope tube [56b2eb8a89e9]": 0
+        }
+      },
+      {
+        "surface": "Primary mirror / reflective_face",
+        "survivors": 700,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {
+          "Central baffle [98f647859783]": 0,
+          "Outer telescope tube [56b2eb8a89e9]": 0
+        }
+      },
+      {
+        "surface": "Secondary mirror / reflective_face",
+        "survivors": 660,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 40,
+        "mechanical_by_component": {
+          "Central baffle [98f647859783]": 40,
+          "Outer telescope tube [56b2eb8a89e9]": 0
+        }
+      },
+      {
+        "surface": "Image-plane placeholder / detector",
+        "survivors": 660,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {
+          "Central baffle [98f647859783]": 0,
+          "Outer telescope tube [56b2eb8a89e9]": 0
+        }
+      }
+    ],
+    "qualification": "nominal on-axis reference",
+    "status": "computed",
+    "rms_spot_um": 9.051876393163816e-11,
+    "wavefront_rms_waves": 1.430876792345915e-10,
+    "surviving_rays": 660,
+    "warnings": [
+      "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
+      "Supported mechanical volumes and tessellated CAD surfaces block ray segments unless excluded; ghosts and stray light are not traced. Pupil diffraction is approximate.",
+      "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
+      "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput."
+    ]
+  },
+  {
+    "template": "Cassegrain optomechanical concept \u2014 illustrative",
+    "path": "saved",
+    "wavelength_um": 0.55,
+    "pupil_samples": 33,
+    "detector_clear_fraction": 1.0,
+    "stages": [
+      {
+        "surface": "Entrance aperture / aperture",
+        "survivors": 700,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {
+          "Central baffle [fbeacbe41bd1]": 0,
+          "Outer telescope tube [4d836965244e]": 0,
+          "Internal stray-light vane stack [f172110f4c8f]": 0,
+          "Secondary mirror spider [751accc9db3c]": 0,
+          "Primary mirror retaining ring [759398a343f0]": 0,
+          "Instrument mounting bench [6e0462615dc2]": 0
+        }
+      },
+      {
+        "surface": "Primary mirror / reflective_face",
+        "survivors": 488,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 212,
+        "mechanical_by_component": {
+          "Central baffle [fbeacbe41bd1]": 0,
+          "Outer telescope tube [4d836965244e]": 0,
+          "Internal stray-light vane stack [f172110f4c8f]": 176,
+          "Secondary mirror spider [751accc9db3c]": 36,
+          "Primary mirror retaining ring [759398a343f0]": 0,
+          "Instrument mounting bench [6e0462615dc2]": 0
+        }
+      },
+      {
+        "surface": "Secondary mirror / reflective_face",
+        "survivors": 452,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 36,
+        "mechanical_by_component": {
+          "Central baffle [fbeacbe41bd1]": 36,
+          "Outer telescope tube [4d836965244e]": 0,
+          "Internal stray-light vane stack [f172110f4c8f]": 0,
+          "Secondary mirror spider [751accc9db3c]": 0,
+          "Primary mirror retaining ring [759398a343f0]": 0,
+          "Instrument mounting bench [6e0462615dc2]": 0
+        }
+      },
+      {
+        "surface": "Image-plane placeholder / detector",
+        "survivors": 452,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {
+          "Central baffle [fbeacbe41bd1]": 0,
+          "Outer telescope tube [4d836965244e]": 0,
+          "Internal stray-light vane stack [f172110f4c8f]": 0,
+          "Secondary mirror spider [751accc9db3c]": 0,
+          "Primary mirror retaining ring [759398a343f0]": 0,
+          "Instrument mounting bench [6e0462615dc2]": 0
+        }
+      }
+    ],
+    "qualification": "nominal on-axis reference",
+    "status": "computed",
+    "rms_spot_um": 8.6450349798375e-11,
+    "wavefront_rms_waves": 1.5199155031344211e-10,
+    "surviving_rays": 452,
+    "warnings": [
+      "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
+      "Supported mechanical volumes and tessellated CAD surfaces block ray segments unless excluded; ghosts and stray light are not traced. Pupil diffraction is approximate.",
+      "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
+      "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput."
+    ]
+  },
+  {
+    "template": "OPIR infrared payload \u2014 conceptual",
+    "path": "saved",
+    "wavelength_um": 3.0,
+    "pupil_samples": 33,
+    "detector_clear_fraction": 1.0,
+    "stages": [
+      {
+        "surface": "Entrance aperture / aperture",
+        "survivors": 716,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {
+          "Optical enclosure [e3399ee5ed43]": 0,
+          "Primary baffle [ac6314a86344]": 0,
+          "Cold shield [d5888f3b81d3]": 0,
+          "Spacecraft bus envelope [302197be5cb0]": 0
+        }
+      },
+      {
+        "surface": "Primary IR mirror / reflective_face",
+        "survivors": 716,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {
+          "Optical enclosure [e3399ee5ed43]": 0,
+          "Primary baffle [ac6314a86344]": 0,
+          "Cold shield [d5888f3b81d3]": 0,
+          "Spacecraft bus envelope [302197be5cb0]": 0
+        }
+      },
+      {
+        "surface": "Secondary IR mirror / reflective_face",
+        "survivors": 676,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 40,
+        "mechanical_by_component": {
+          "Optical enclosure [e3399ee5ed43]": 0,
+          "Primary baffle [ac6314a86344]": 40,
+          "Cold shield [d5888f3b81d3]": 0,
+          "Spacecraft bus envelope [302197be5cb0]": 0
+        }
+      },
+      {
+        "surface": "Infrared focal plane / detector",
+        "survivors": 676,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {
+          "Optical enclosure [e3399ee5ed43]": 0,
+          "Primary baffle [ac6314a86344]": 0,
+          "Cold shield [d5888f3b81d3]": 0,
+          "Spacecraft bus envelope [302197be5cb0]": 0
+        }
+      }
+    ],
+    "qualification": "nominal on-axis reference",
+    "status": "computed",
+    "rms_spot_um": 1.3280907602085324e-10,
+    "wavefront_rms_waves": 1.928937192628861e-11,
+    "surviving_rays": 676,
+    "warnings": [
+      "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
+      "Supported mechanical volumes and tessellated CAD surfaces block ray segments unless excluded; ghosts and stray light are not traced. Pupil diffraction is approximate.",
+      "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
+      "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput."
+    ]
+  },
+  {
+    "template": "Native imaging reference \u2014 paraboloid",
+    "path": "saved",
+    "wavelength_um": 0.55,
+    "pupil_samples": 33,
+    "detector_clear_fraction": 1.0,
+    "stages": [
+      {
+        "surface": "Entrance reference / aperture",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Ideal paraboloid / reflective_face",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Focal plane / detector",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      }
+    ],
+    "qualification": "nominal on-axis reference",
+    "status": "computed",
+    "rms_spot_um": 3.315842385919089e-12,
+    "wavefront_rms_waves": 0.0,
+    "surviving_rays": 797,
+    "warnings": [
+      "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
+      "Supported mechanical volumes and tessellated CAD surfaces block ray segments unless excluded; ghosts and stray light are not traced. Pupil diffraction is approximate.",
+      "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
+      "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput."
+    ]
+  },
+  {
+    "template": "Native imaging reference \u2014 cassegrain",
+    "path": "saved",
+    "wavelength_um": 0.55,
+    "pupil_samples": 33,
+    "detector_clear_fraction": 1.0,
+    "stages": [
+      {
+        "surface": "Entrance reference / aperture",
+        "survivors": 700,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Parabolic primary / reflective_face",
+        "survivors": 700,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Hyperbolic secondary / reflective_face",
+        "survivors": 700,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Final focal plane / detector",
+        "survivors": 700,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      }
+    ],
+    "qualification": "nominal on-axis reference",
+    "status": "computed",
+    "rms_spot_um": 8.84846958604451e-11,
+    "wavefront_rms_waves": 1.51262534252961e-10,
+    "surviving_rays": 700,
+    "warnings": [
+      "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
+      "Supported mechanical volumes and tessellated CAD surfaces block ray segments unless excluded; ghosts and stray light are not traced. Pupil diffraction is approximate.",
+      "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
+      "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput."
+    ]
+  },
+  {
+    "template": "Native imaging reference \u2014 Cassegrain with mechanics",
+    "path": "saved",
+    "wavelength_um": 0.55,
+    "pupil_samples": 33,
+    "detector_clear_fraction": 1.0,
+    "stages": [
+      {
+        "surface": "Entrance aperture / aperture",
+        "survivors": 700,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {
+          "Central baffle [591374001eba]": 0,
+          "Outer telescope tube [4f274ce7dff4]": 0,
+          "Internal stray-light vane stack [f5fc393de5a7]": 0,
+          "Secondary mirror spider [6e84c350bb6e]": 0,
+          "Primary mirror retaining ring [55f215d68fa6]": 0,
+          "Instrument mounting bench [b9212d5e2413]": 0
+        }
+      },
+      {
+        "surface": "Primary mirror / reflective_face",
+        "survivors": 488,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 212,
+        "mechanical_by_component": {
+          "Central baffle [591374001eba]": 0,
+          "Outer telescope tube [4f274ce7dff4]": 0,
+          "Internal stray-light vane stack [f5fc393de5a7]": 176,
+          "Secondary mirror spider [6e84c350bb6e]": 36,
+          "Primary mirror retaining ring [55f215d68fa6]": 0,
+          "Instrument mounting bench [b9212d5e2413]": 0
+        }
+      },
+      {
+        "surface": "Secondary mirror / reflective_face",
+        "survivors": 452,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 36,
+        "mechanical_by_component": {
+          "Central baffle [591374001eba]": 36,
+          "Outer telescope tube [4f274ce7dff4]": 0,
+          "Internal stray-light vane stack [f5fc393de5a7]": 0,
+          "Secondary mirror spider [6e84c350bb6e]": 0,
+          "Primary mirror retaining ring [55f215d68fa6]": 0,
+          "Instrument mounting bench [b9212d5e2413]": 0
+        }
+      },
+      {
+        "surface": "Final focal plane / detector",
+        "survivors": 452,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {
+          "Central baffle [591374001eba]": 0,
+          "Outer telescope tube [4f274ce7dff4]": 0,
+          "Internal stray-light vane stack [f5fc393de5a7]": 0,
+          "Secondary mirror spider [6e84c350bb6e]": 0,
+          "Primary mirror retaining ring [55f215d68fa6]": 0,
+          "Instrument mounting bench [b9212d5e2413]": 0
+        }
+      }
+    ],
+    "qualification": "nominal on-axis reference",
+    "status": "computed",
+    "rms_spot_um": 8.6450349798375e-11,
+    "wavefront_rms_waves": 1.5199155031344211e-10,
+    "surviving_rays": 452,
+    "warnings": [
+      "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
+      "Supported mechanical volumes and tessellated CAD surfaces block ray segments unless excluded; ghosts and stray light are not traced. Pupil diffraction is approximate.",
+      "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
+      "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput."
+    ]
+  },
+  {
+    "template": "Native imaging reference \u2014 folded three-mirror",
+    "path": "saved",
+    "wavelength_um": 0.55,
+    "pupil_samples": 33,
+    "detector_clear_fraction": 1.0,
+    "stages": [
+      {
+        "surface": "Entrance aperture / aperture",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Parabolic primary / reflective_face",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "First fold / reflective_face",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Second fold / reflective_face",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Focal plane / detector",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      }
+    ],
+    "qualification": "nominal on-axis reference",
+    "status": "computed",
+    "rms_spot_um": 5.333403765136515e-06,
+    "wavefront_rms_waves": 1.0318505334854331e-07,
+    "surviving_rays": 797,
+    "warnings": [
+      "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
+      "Supported mechanical volumes and tessellated CAD surfaces block ray segments unless excluded; ghosts and stray light are not traced. Pupil diffraction is approximate.",
+      "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
+      "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput."
+    ]
+  },
+  {
+    "template": "Off-axis three-mirror anastigmat concept \u2014 unsolved",
+    "path": "saved",
+    "wavelength_um": 0.55,
+    "pupil_samples": 33,
+    "detector_clear_fraction": 0.24968632371392724,
+    "stages": [
+      {
+        "surface": "Entrance aperture / aperture",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Parabolic primary / reflective_face",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Secondary mirror (placeholder) / reflective_face",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Tertiary mirror (placeholder) / reflective_face",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      },
+      {
+        "surface": "Focal plane / detector",
+        "survivors": 797,
+        "miss": 0,
+        "aperture": 0,
+        "tir": 0
+      }
+    ],
+    "qualification": "traceable; not qualified",
+    "status": "computed",
+    "rms_spot_um": 15098.256679551956,
+    "wavefront_rms_waves": 460.0697823642552,
+    "surviving_rays": 797,
+    "warnings": [
+      "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
+      "Supported mechanical volumes and tessellated CAD surfaces block ray segments unless excluded; ghosts and stray light are not traced. Pupil diffraction is approximate.",
+      "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
+      "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput.",
+      "24.97% of geometrical focal-plane hits are inside the detector clear diameter; the PSF/PRF remain local unbounded-plane responses.",
+      "Non-negligible exit angle or NA: compare against independent diffraction solver before interpreting PSF.",
+      "Pupil phase changes by >0.25 wave per ray sample; increase pupil sampling and verify convergence."
+    ]
+  }
+]

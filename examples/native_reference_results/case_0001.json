@@ -1,0 +1,122 @@
+{
+  "engine": "native-sequential-scalar-v1",
+  "project_name": "Native imaging reference \u2014 cassegrain",
+  "geometry_sha256": "475161951e894956f8ee7aa85b5436ebf534fd9009bd148912e1be532dae889d",
+  "simulation_project_sha256": "be905280daaf5471b71407aca1372953964e40c438d1aa86bc0bf49dd316f99f",
+  "settings": {
+    "wavelength_um": 0.55,
+    "field_xy_deg": [
+      0.0,
+      0.0
+    ],
+    "pupil_samples": 65,
+    "fft_padding": 4,
+    "pixel_pitch_um": 5.0,
+    "prf_pixels": 65,
+    "launch_sign": -1,
+    "entrance_diameter_mm": null,
+    "entrance_obscuration_mm": 68.0,
+    "focus_offset_mm": 0.0,
+    "allow_ideal_filter": false,
+    "max_ray_overlays": 60
+  },
+  "detector_component_id": "a369562df4d8",
+  "detector_reference_world_xyz_mm": [
+    0.0,
+    0.0,
+    -110.0
+  ],
+  "detector_transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -110.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "metrics": {
+    "psf_centroid_xy_mm": [
+      -9.530478459191478e-06,
+      -9.530478459191319e-06
+    ],
+    "encircled_energy_50_radius_um": 3.0510549328853775,
+    "encircled_energy_80_radius_um": 8.77992580824212,
+    "relative_peak_same_pupil": 1.0,
+    "launched_rays": 2836,
+    "detector_rays": 2836,
+    "geometric_detector_clear_fraction": 1.0,
+    "chief_detector_xy_mm": [
+      0.0,
+      0.0
+    ],
+    "geometric_pupil_fraction": 1.0,
+    "geometric_centroid_xy_mm": [
+      0.0,
+      0.0
+    ],
+    "geometric_rms_spot_um": 9.250682506384145e-11,
+    "wavefront_rms_waves_piston_removed": 1.4626175865777618e-10,
+    "max_neighbor_opd_step_waves": 8.268133652481165e-10,
+    "exit_na": 0.054014598540144856,
+    "chief_incidence_deg": 0.0,
+    "psf_sample_spacing_um": 0.6547340201261564,
+    "exit_plane_to_detector_mm": 370.14991829604594,
+    "exit_grid_spacing_mm": 0.6073030731898816,
+    "prf_pixel_pitch_um": 5.0,
+    "prf_crop_energy_fraction": 0.9990335975318205
+  },
+  "stages": [
+    {
+      "surface": "Entrance reference / aperture",
+      "survivors": 2836,
+      "miss": 0,
+      "aperture": 0,
+      "tir": 0
+    },
+    {
+      "surface": "Parabolic primary / reflective_face",
+      "survivors": 2836,
+      "miss": 0,
+      "aperture": 0,
+      "tir": 0
+    },
+    {
+      "surface": "Hyperbolic secondary / reflective_face",
+      "survivors": 2836,
+      "miss": 0,
+      "aperture": 0,
+      "tir": 0
+    },
+    {
+      "surface": "Final focal plane / detector",
+      "survivors": 2836,
+      "miss": 0,
+      "aperture": 0,
+      "tir": 0
+    }
+  ],
+  "warnings": [
+    "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
+    "Mechanical CAD, baffles, spiders, unlisted surfaces, ghosts and stray light are not traced. Entrance obstruction is explicit.",
+    "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
+    "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput."
+  ]
+}
