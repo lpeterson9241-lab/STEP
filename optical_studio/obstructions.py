@@ -56,6 +56,15 @@ def compile_obstructions(project):
 def blocked_segments(objects,p,d,t):
     blocked=np.zeros(len(p),bool); counts={}
     for c,w,mesh in objects:
+        if c is None:
+            from .native_imaging import intersect
+            distance,local,_,valid=intersect(mesh,p,d)
+            radius=np.hypot(local[:,0],local[:,1])
+            hit=valid & (distance<t-1e-7) & (radius<=mesh.diameter/2) & (radius>=mesh.hole/2)
+            key=f'Mirror crossing: {mesh.label} [{mesh.cid}]'
+            counts[key]=int((hit & ~blocked).sum())
+            blocked |= hit
+            continue
         q=(p-w[:3,3])@w[:3,:3]; k=d@w[:3,:3]; v=c.params
         def ring(i,o,l,h):return ring_hit(q,k,t,i/2,o/2,l,h)
         if c.kind=='cad':

@@ -230,7 +230,7 @@ def _metrics(psf,dx,reference):
             'relative_peak_same_pupil':float(psf.max()/reference.max())},mtf,freq
 
 
-def simulate(project:Project, settings:ImagingSettings=ImagingSettings()):
+def simulate(project:Project, settings:ImagingSettings=ImagingSettings(), *, capture=None):
     """Trace a plane wave and calculate a scalar near-focus PSF plus pixel PRF.
 
     Supported mechanical geometry blocks finite ray segments by default.
@@ -241,10 +241,15 @@ def simulate(project:Project, settings:ImagingSettings=ImagingSettings()):
     r=np.hypot(X,Y); mask=(r<=D/2+1e-10)&(r>=settings.entrance_obscuration_mm/2-1e-10)
     p=launch+X.ravel()[:,None]*ex+Y.ravel()[:,None]*ey; d=np.repeat(direction[None,:],len(p),axis=0); opl=np.zeros(len(p)); alive=mask.ravel().copy()
     from .obstructions import compile_obstructions, blocked_segments
-    objects=compile_obstructions(project)
+    mechanics=list(compile_obstructions(project))
+    mirrors=[face for face in surfaces if face.interaction=='reflect']
+    check_faces=project.metadata.get('check_mirror_crossings',len(mirrors)>=3)
     launched=int(alive.sum()); n=1.; history=[p.copy()]; blocked_rays={}; stages=[]; last_p=last_d=last_op=None
     for s in surfaces:
         if s.interaction=='detector': last_p=p.copy();last_d=d.copy();last_op=opl.copy()
+        objects=mechanics.copy()
+        if check_faces:
+            objects.extend((None,None,face) for face in mirrors if face.cid!=s.cid)
         losses={}
         if objects:
             idx=np.flatnonzero(alive); t,_,_,ok=intersect(s,p[idx],d[idx]); ids=idx[ok]
@@ -260,9 +265,13 @@ def simulate(project:Project, settings:ImagingSettings=ImagingSettings()):
                     blocked_rays['blocked_'+str(j)]=np.vstack([*[h[j] for h in history],p[j]+dist*d[j]])
             alive[ids[blocked]]=False
         hits,n,counts=_advance(s,p,d,opl,n,alive,clip=s.interaction!='detector')
-        if objects: counts.update(mechanical_blocked=sum(losses.values()),mechanical_by_component=losses)
+        if objects:
+            crossings={k:v for k,v in losses.items() if k.startswith('Mirror crossing: ')}
+            mechanical={k:v for k,v in losses.items() if k not in crossings}
+            counts.update(mechanical_blocked=sum(mechanical.values()),mechanical_by_component=mechanical,
+                          mirror_blocked=sum(crossings.values()),mirror_by_surface=crossings)
         history.append(p.copy()); stages.append({'surface':s.label,'survivors':int(len(hits)),**counts})
-        if not len(hits): raise ValueError(f'No rays survive {s.label}; check optical prescription, aperture and signed positions. Surface losses: intersection misses={counts["miss"]}, aperture clips={counts["aperture"]}, total internal reflection={counts["tir"]}. Mechanical blocks={counts.get("mechanical_blocked",0)}. Previous surface: {stages[-2]["surface"] if len(stages)>1 else "launch"}.')
+        if not len(hits): raise ValueError(f'No rays survive {s.label}; check optical prescription, aperture and signed positions. Surface losses: intersection misses={counts["miss"]}, aperture clips={counts["aperture"]}, total internal reflection={counts["tir"]}. Unexpected mirror hits={counts.get("mirror_by_surface",{})}. Mechanical blocks={counts.get("mechanical_blocked",0)}. Previous surface: {stages[-2]["surface"] if len(stages)>1 else "launch"}.')
     if n!=1.: raise ValueError('Detector must be in vacuum; embedded detectors unsupported')
     good=alive.copy(); valid=np.flatnonzero(good)
     if len(valid)<25: raise ValueError('Too few surviving pupil samples for diffraction')
@@ -326,6 +335,20 @@ def simulate(project:Project, settings:ImagingSettings=ImagingSettings()):
               'PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput.']
     stop=project.metadata['optical_sequence'].get('stop_component_id')
     if stop and stop!=surfaces[0].cid: warnings.append('Named stop is not the first component. Launch grid is set by the first component or the explicit entrance diameter, not an automatically imaged entrance pupil.')
+    active=inside_detector.copy()
+    if 'detector_layout' in project.metadata:
+        from .detector_config import DetectorLayout
+        layout=DetectorLayout(**project.metadata['detector_layout']).validate()
+        active &= np.all(np.abs(detector_xy+chief_local) <=
+                         np.array([layout.columns*layout.pitch_x_um,layout.rows*layout.pitch_y_um])/2000,axis=1)
+    metrics.update(plane_hits=int(len(valid)),active_hits=int(active.sum()),
+                   outside_active=int((~active).sum()),active_launch_fraction=float(active.sum()/launched))
+    if capture is not None:
+        capture.update(xy=exit_xy, distance=L, opd=opd, density=amps,
+                       area=spacing**2/amps**2, origins=history[0][valid],
+                       active=active, launched=launched, direction=direction, axes=(ex,ey),
+                       surfaces=surfaces, launch_grid=history[0][mask.ravel()],
+                       chief=chief_local, mechanics=mechanics)
     if detector_fraction<1: warnings.append(f'{detector_fraction:.2%} of geometrical focal-plane hits are inside the detector clear diameter; the PSF/PRF remain local unbounded-plane responses.')
     if angle>3 or na>.12: warnings.append('Non-negligible exit angle or NA: compare against independent diffraction solver before interpreting PSF.')
     # Neighbor phase-difference diagnostic on the original grid (not padded samples).

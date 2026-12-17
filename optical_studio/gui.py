@@ -374,7 +374,8 @@ class MainWindow(QMainWindow):
         self._tree_structure=None
         self._view_timer=QTimer(self);self._view_timer.setSingleShot(True)
         self._view_timer.setInterval(80);self._view_timer.timeout.connect(self.refresh_view)
-        self.setWindowTitle('Optical Satellite Studio — v0.22.7 (Materials & coating studies)')
+        from . import __version__
+        self.setWindowTitle(f'Optical Satellite Studio — v{__version__}')
         self.resize(1420,860)
         self._build()
         self.refresh_tree()
@@ -409,6 +410,8 @@ class MainWindow(QMainWindow):
         menu_bar=self.menuBar()
         # Keep the menu inside the window on macOS for a predictable layout.
         menu_bar.setNativeMenuBar(False)
+        from .tma_mechanics import VARIANTS
+        from .physical_lab import run_lab
         sections={
             'File': [('Open project',self.open),('Save project',self.save),
                      ('Export Zemax handoff JSON',self.export),('Export optical prescription JSON',self.export_sequential),
@@ -420,7 +423,9 @@ class MainWindow(QMainWindow):
                           ('Native imaging reference — Cassegrain',lambda:self.new_native_reference('cassegrain')),
                           ('Native imaging reference — Cassegrain with mechanics',lambda:self.new_library_template('detailed_reference')),
                           ('Native imaging reference — folded three-mirror',lambda:self.new_library_template('folded_reference')),
-                          ('Off-axis TMA concept — unsolved',lambda:self.new_library_template('tma_concept'))],
+                          ('Off-axis TMA concept — unsolved',lambda:self.new_library_template('tma_concept')),
+                          *((label, lambda checked=False, k=k: self.new_library_template(k))
+                            for k,label in VARIANTS.items())],
             'Assembly': [('Add assembly group',lambda:self.add('assembly')),
                          ('Optical element separations',self.edit_optical_spacings),
                          ('Attach STEP model',self.attach_step),('Attach geometry files',self.attach_geometry_files),
@@ -448,7 +453,7 @@ class MainWindow(QMainWindow):
                         ('Surface physics and scattering',self.edit_surface_behaviors),
                         ('Coating physics catalog',lambda:self.manage_catalog('coating')),
                         ('Thermo-optical and IR emission report',self.show_thermo_optical_report)],
-            'Imaging': [('Detector configuration',self.edit_detector_layout),('Opaque mechanical components',self.edit_opaque_components),('Field and wavelength batch',self.open_field_batch),('Configure and run native imaging',self.native_imaging),
+            'Imaging': [('Physical optics study…',lambda:run_lab(self)),('Detector configuration',self.edit_detector_layout),('Opaque mechanical components',self.edit_opaque_components),('Field and wavelength batch',self.open_field_batch),('Configure and run native imaging',self.native_imaging),
                         ('View last native result',self.view_native_result),('Open saved native result',self.open_saved_native_result),('Sweep Studio',self.open_sweep_studio),('Open optical response array',self.preview_optical_response),
                         ('Edit explicit optical path',self.edit_optical_path)],
             'Notes & Help': [('Operating notes',self.open_operating_notes)],
