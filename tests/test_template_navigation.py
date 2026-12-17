@@ -53,3 +53,19 @@ def test_wheel_does_not_zoom(monkeypatch):
     assert e.accepted and v._zoom_factor==1
     v.zoom(1.25);assert v._zoom_factor==1.25
     v.close()
+
+@pytest.mark.parametrize('field',[(0.,0.),(.2,0.),(-.2,0.),(0.,.2),(0.,-.2)])
+def test_tma_field_clearance(field):
+    p=tma_concept()
+    result=simulate(p,replace(project_imaging_defaults(p),field_xy_deg=field,pupil_samples=33))
+    assert result['stages'][0]['survivors']==(797 if field==(0.,0.) else 795)
+    assert result['metrics']['detector_rays']==result['stages'][0]['survivors']
+    assert result['metrics']['geometric_detector_clear_fraction']==1
+    assert result['metrics']['geometric_rms_spot_um']<50
+    assert all(stage['mirror_blocked']==0 for stage in result['stages'])
+
+def test_unexpected_fold_blocks_input():
+    p=folded_reference()
+    p.components[2].position[0]=180.
+    with pytest.raises(ValueError,match='Mirror crossing: First fold'):
+        simulate(p,replace(project_imaging_defaults(p),pupil_samples=33))
