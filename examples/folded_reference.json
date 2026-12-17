@@ -4,12 +4,12 @@
   "schema_version": 1,
   "components": [
     {
-      "id": "61a556ce29eb",
+      "id": "ad924cccc81c",
       "name": "Entrance aperture",
       "kind": "aperture",
       "enabled": true,
       "position": [
-        0.0,
+        180.0,
         0.0,
         600.0
       ],
@@ -29,7 +29,7 @@
       "metadata": {}
     },
     {
-      "id": "5cd962fd50d7",
+      "id": "0d51917c50b6",
       "name": "Parabolic primary",
       "kind": "mirror",
       "enabled": true,
@@ -44,7 +44,7 @@
         0.0
       ],
       "params": {
-        "diameter": 50.0,
+        "diameter": 420.0,
         "radius": 1000.0,
         "conic": -1.0,
         "hole_diameter": 0.0,
@@ -63,18 +63,18 @@
       "metadata": {}
     },
     {
-      "id": "e4f4d79fcc1e",
+      "id": "db48d36824a1",
       "name": "First fold",
       "kind": "mirror",
       "enabled": true,
       "position": [
-        0.0,
+        108.0,
         0.0,
         200.0
       ],
       "rotation": [
         0.0,
-        -45.0,
+        35.10056182273753,
         0.0
       ],
       "params": {
@@ -97,18 +97,18 @@
       "metadata": {}
     },
     {
-      "id": "0175df977ea5",
+      "id": "6fb7cd96ee18",
       "name": "Second fold",
       "kind": "mirror",
       "enabled": true,
       "position": [
-        150.0,
+        -42.0,
         0.0,
         200.0
       ],
       "rotation": [
         0.0,
-        -45.0,
+        45.0,
         0.0
       ],
       "params": {
@@ -131,14 +131,14 @@
       "metadata": {}
     },
     {
-      "id": "ed71580e95e0",
+      "id": "97ac2a3bbf3d",
       "name": "Focal plane",
       "kind": "detector",
       "enabled": true,
       "position": [
-        150.0,
+        -42.0,
         0.0,
-        350.0
+        368.84792613407416
       ],
       "rotation": [
         0.0,
@@ -344,11 +344,11 @@
     "purpose": "Educational folded paraboloid benchmark with near-plane folds. Not an anastigmat; mechanical occultation is not modeled.",
     "optical_sequence": {
       "component_ids": [
-        "61a556ce29eb",
-        "5cd962fd50d7",
-        "e4f4d79fcc1e",
-        "0175df977ea5",
-        "ed71580e95e0"
+        "ad924cccc81c",
+        "0d51917c50b6",
+        "db48d36824a1",
+        "6fb7cd96ee18",
+        "97ac2a3bbf3d"
       ],
       "wavelengths_um": [
         0.55
@@ -359,7 +359,7 @@
           0.0
         ]
       ],
-      "stop_component_id": "61a556ce29eb"
+      "stop_component_id": "ad924cccc81c"
     },
     "native_imaging_defaults": {
       "launch_sign": -1,

@@ -1,0 +1,3 @@
+{"pupil_samples":33,"pixels":15,"subpixels":3,"basis":"actual","weighted":true,"order":5,
+"scatter_model":"gaussian","sigma_mrad":2,"scatter_fraction":0.01,"detector_reflection":0.04,
+"repeats":4,"polarization":"unpolarized","convergence":true}

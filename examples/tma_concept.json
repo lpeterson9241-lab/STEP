@@ -4,7 +4,7 @@
   "schema_version": 1,
   "components": [
     {
-      "id": "3ed38f0794d5",
+      "id": "7a1094fe3a8c",
       "name": "Entrance aperture",
       "kind": "aperture",
       "enabled": true,
@@ -29,8 +29,8 @@
       "metadata": {}
     },
     {
-      "id": "ee65b314a8db",
-      "name": "Parabolic primary",
+      "id": "071e2c6a6054",
+      "name": "M1 primary",
       "kind": "mirror",
       "enabled": true,
       "position": [
@@ -40,13 +40,13 @@
       ],
       "rotation": [
         0.0,
-        0.0,
+        7.000000000000001,
         0.0
       ],
       "params": {
-        "diameter": 50.0,
-        "radius": 1000.0,
-        "conic": -1.0,
+        "diameter": 56,
+        "radius": 872.6487636041602,
+        "conic": -0.8547449606517501,
         "hole_diameter": 0.0,
         "substrate_thickness": 5.0,
         "a4": 0.0,
@@ -63,24 +63,24 @@
       "metadata": {}
     },
     {
-      "id": "90b77fbb3475",
-      "name": "Secondary mirror (placeholder)",
+      "id": "731a50ee84d0",
+      "name": "M2 secondary",
       "kind": "mirror",
       "enabled": true,
       "position": [
+        52.76909582987138,
         0.0,
-        0.0,
-        200.0
+        211.64528343437397
       ],
       "rotation": [
         0.0,
-        -45.0,
+        -0.8934893887043085,
         0.0
       ],
       "params": {
-        "diameter": 80.0,
-        "radius": -400.0,
-        "conic": -2.0,
+        "diameter": 48,
+        "radius": 728.4744445096028,
+        "conic": -2.770035152318977,
         "hole_diameter": 0.0,
         "substrate_thickness": 5.0,
         "a4": 0.0,
@@ -97,24 +97,24 @@
       "metadata": {}
     },
     {
-      "id": "98fcafa4e15a",
-      "name": "Tertiary mirror (placeholder)",
+      "id": "9d11171186d3",
+      "name": "M3 tertiary",
       "kind": "mirror",
       "enabled": true,
       "position": [
-        150.0,
+        115.33048517472591,
         0.0,
-        200.0
+        -9.633913467955267
       ],
       "rotation": [
         0.0,
-        -45.0,
+        -2.8920703770028995,
         0.0
       ],
       "params": {
-        "diameter": 50.0,
-        "radius": 600.0,
-        "conic": -1.0,
+        "diameter": 48,
+        "radius": 695.6440862242721,
+        "conic": 0.7657248000810707,
         "hole_diameter": 0.0,
         "substrate_thickness": 5.0,
         "a4": 0.0,
@@ -131,18 +131,18 @@
       "metadata": {}
     },
     {
-      "id": "6269637dc242",
+      "id": "ecbae43397aa",
       "name": "Focal plane",
       "kind": "detector",
       "enabled": true,
       "position": [
-        150.0,
+        144.00705292967925,
         0.0,
-        350.0
+        152.95189070427537
       ],
       "rotation": [
         0.0,
-        0.0,
+        10.00283802340282,
         0.0
       ],
       "params": {
@@ -341,14 +341,14 @@
   },
   "coating_library": {},
   "metadata": {
-    "purpose": "Mechanical layout for three-powered-mirror design exploration only. Placeholder prescriptions are not an anastigmatic solution; no validated focus or field correction.",
+    "purpose": "Geometrically fitted starting prescription, not an anastigmatic solution. Evaluate field aberrations before use.",
     "optical_sequence": {
       "component_ids": [
-        "3ed38f0794d5",
-        "ee65b314a8db",
-        "90b77fbb3475",
-        "98fcafa4e15a",
-        "6269637dc242"
+        "7a1094fe3a8c",
+        "071e2c6a6054",
+        "731a50ee84d0",
+        "9d11171186d3",
+        "ecbae43397aa"
       ],
       "wavelengths_um": [
         0.55
@@ -359,12 +359,12 @@
           0.0
         ]
       ],
-      "stop_component_id": "3ed38f0794d5"
+      "stop_component_id": "7a1094fe3a8c"
     },
     "native_imaging_defaults": {
       "launch_sign": -1,
       "pixel_pitch_um": 5.0
     },
-    "warning": "Mechanical layout for three-powered-mirror design exploration only. Placeholder prescriptions are not an anastigmatic solution; no validated focus or field correction."
+    "warning": "Geometrically fitted starting prescription, not an anastigmatic solution. Evaluate field aberrations before use."
   }
 }

@@ -14,9 +14,11 @@
         "tir": 0,
         "mechanical_blocked": 0,
         "mechanical_by_component": {
-          "Central baffle [98f647859783]": 0,
-          "Outer telescope tube [56b2eb8a89e9]": 0
-        }
+          "Central baffle [fa8c579e46d0]": 0,
+          "Outer telescope tube [6df9b4f74943]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Primary mirror / reflective_face",
@@ -26,9 +28,11 @@
         "tir": 0,
         "mechanical_blocked": 0,
         "mechanical_by_component": {
-          "Central baffle [98f647859783]": 0,
-          "Outer telescope tube [56b2eb8a89e9]": 0
-        }
+          "Central baffle [fa8c579e46d0]": 0,
+          "Outer telescope tube [6df9b4f74943]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Secondary mirror / reflective_face",
@@ -38,9 +42,11 @@
         "tir": 0,
         "mechanical_blocked": 40,
         "mechanical_by_component": {
-          "Central baffle [98f647859783]": 40,
-          "Outer telescope tube [56b2eb8a89e9]": 0
-        }
+          "Central baffle [fa8c579e46d0]": 40,
+          "Outer telescope tube [6df9b4f74943]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Image-plane placeholder / detector",
@@ -50,9 +56,11 @@
         "tir": 0,
         "mechanical_blocked": 0,
         "mechanical_by_component": {
-          "Central baffle [98f647859783]": 0,
-          "Outer telescope tube [56b2eb8a89e9]": 0
-        }
+          "Central baffle [fa8c579e46d0]": 0,
+          "Outer telescope tube [6df9b4f74943]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       }
     ],
     "qualification": "nominal on-axis reference",
@@ -82,13 +90,15 @@
         "tir": 0,
         "mechanical_blocked": 0,
         "mechanical_by_component": {
-          "Central baffle [fbeacbe41bd1]": 0,
-          "Outer telescope tube [4d836965244e]": 0,
-          "Internal stray-light vane stack [f172110f4c8f]": 0,
-          "Secondary mirror spider [751accc9db3c]": 0,
-          "Primary mirror retaining ring [759398a343f0]": 0,
-          "Instrument mounting bench [6e0462615dc2]": 0
-        }
+          "Central baffle [7f99f4c8f053]": 0,
+          "Outer telescope tube [0c6cca4418a3]": 0,
+          "Internal stray-light vane stack [4e10a123d150]": 0,
+          "Secondary mirror spider [5d8219acab8b]": 0,
+          "Primary mirror retaining ring [fd513010bc4e]": 0,
+          "Instrument mounting bench [da11341a67de]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Primary mirror / reflective_face",
@@ -98,13 +108,15 @@
         "tir": 0,
         "mechanical_blocked": 212,
         "mechanical_by_component": {
-          "Central baffle [fbeacbe41bd1]": 0,
-          "Outer telescope tube [4d836965244e]": 0,
-          "Internal stray-light vane stack [f172110f4c8f]": 176,
-          "Secondary mirror spider [751accc9db3c]": 36,
-          "Primary mirror retaining ring [759398a343f0]": 0,
-          "Instrument mounting bench [6e0462615dc2]": 0
-        }
+          "Central baffle [7f99f4c8f053]": 0,
+          "Outer telescope tube [0c6cca4418a3]": 0,
+          "Internal stray-light vane stack [4e10a123d150]": 176,
+          "Secondary mirror spider [5d8219acab8b]": 36,
+          "Primary mirror retaining ring [fd513010bc4e]": 0,
+          "Instrument mounting bench [da11341a67de]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Secondary mirror / reflective_face",
@@ -114,13 +126,15 @@
         "tir": 0,
         "mechanical_blocked": 36,
         "mechanical_by_component": {
-          "Central baffle [fbeacbe41bd1]": 36,
-          "Outer telescope tube [4d836965244e]": 0,
-          "Internal stray-light vane stack [f172110f4c8f]": 0,
-          "Secondary mirror spider [751accc9db3c]": 0,
-          "Primary mirror retaining ring [759398a343f0]": 0,
-          "Instrument mounting bench [6e0462615dc2]": 0
-        }
+          "Central baffle [7f99f4c8f053]": 36,
+          "Outer telescope tube [0c6cca4418a3]": 0,
+          "Internal stray-light vane stack [4e10a123d150]": 0,
+          "Secondary mirror spider [5d8219acab8b]": 0,
+          "Primary mirror retaining ring [fd513010bc4e]": 0,
+          "Instrument mounting bench [da11341a67de]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Image-plane placeholder / detector",
@@ -130,13 +144,15 @@
         "tir": 0,
         "mechanical_blocked": 0,
         "mechanical_by_component": {
-          "Central baffle [fbeacbe41bd1]": 0,
-          "Outer telescope tube [4d836965244e]": 0,
-          "Internal stray-light vane stack [f172110f4c8f]": 0,
-          "Secondary mirror spider [751accc9db3c]": 0,
-          "Primary mirror retaining ring [759398a343f0]": 0,
-          "Instrument mounting bench [6e0462615dc2]": 0
-        }
+          "Central baffle [7f99f4c8f053]": 0,
+          "Outer telescope tube [0c6cca4418a3]": 0,
+          "Internal stray-light vane stack [4e10a123d150]": 0,
+          "Secondary mirror spider [5d8219acab8b]": 0,
+          "Primary mirror retaining ring [fd513010bc4e]": 0,
+          "Instrument mounting bench [da11341a67de]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       }
     ],
     "qualification": "nominal on-axis reference",
@@ -166,11 +182,13 @@
         "tir": 0,
         "mechanical_blocked": 0,
         "mechanical_by_component": {
-          "Optical enclosure [e3399ee5ed43]": 0,
-          "Primary baffle [ac6314a86344]": 0,
-          "Cold shield [d5888f3b81d3]": 0,
-          "Spacecraft bus envelope [302197be5cb0]": 0
-        }
+          "Optical enclosure [74118a7e3713]": 0,
+          "Primary baffle [407bc17732d5]": 0,
+          "Cold shield [145a2ff8c625]": 0,
+          "Spacecraft bus envelope [446293e9570f]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Primary IR mirror / reflective_face",
@@ -180,11 +198,13 @@
         "tir": 0,
         "mechanical_blocked": 0,
         "mechanical_by_component": {
-          "Optical enclosure [e3399ee5ed43]": 0,
-          "Primary baffle [ac6314a86344]": 0,
-          "Cold shield [d5888f3b81d3]": 0,
-          "Spacecraft bus envelope [302197be5cb0]": 0
-        }
+          "Optical enclosure [74118a7e3713]": 0,
+          "Primary baffle [407bc17732d5]": 0,
+          "Cold shield [145a2ff8c625]": 0,
+          "Spacecraft bus envelope [446293e9570f]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Secondary IR mirror / reflective_face",
@@ -194,11 +214,13 @@
         "tir": 0,
         "mechanical_blocked": 40,
         "mechanical_by_component": {
-          "Optical enclosure [e3399ee5ed43]": 0,
-          "Primary baffle [ac6314a86344]": 40,
-          "Cold shield [d5888f3b81d3]": 0,
-          "Spacecraft bus envelope [302197be5cb0]": 0
-        }
+          "Optical enclosure [74118a7e3713]": 0,
+          "Primary baffle [407bc17732d5]": 40,
+          "Cold shield [145a2ff8c625]": 0,
+          "Spacecraft bus envelope [446293e9570f]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Infrared focal plane / detector",
@@ -208,11 +230,13 @@
         "tir": 0,
         "mechanical_blocked": 0,
         "mechanical_by_component": {
-          "Optical enclosure [e3399ee5ed43]": 0,
-          "Primary baffle [ac6314a86344]": 0,
-          "Cold shield [d5888f3b81d3]": 0,
-          "Spacecraft bus envelope [302197be5cb0]": 0
-        }
+          "Optical enclosure [74118a7e3713]": 0,
+          "Primary baffle [407bc17732d5]": 0,
+          "Cold shield [145a2ff8c625]": 0,
+          "Spacecraft bus envelope [446293e9570f]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       }
     ],
     "qualification": "nominal on-axis reference",
@@ -331,13 +355,15 @@
         "tir": 0,
         "mechanical_blocked": 0,
         "mechanical_by_component": {
-          "Central baffle [591374001eba]": 0,
-          "Outer telescope tube [4f274ce7dff4]": 0,
-          "Internal stray-light vane stack [f5fc393de5a7]": 0,
-          "Secondary mirror spider [6e84c350bb6e]": 0,
-          "Primary mirror retaining ring [55f215d68fa6]": 0,
-          "Instrument mounting bench [b9212d5e2413]": 0
-        }
+          "Central baffle [c20375d058e4]": 0,
+          "Outer telescope tube [c3d6dc06efc0]": 0,
+          "Internal stray-light vane stack [9722000d7d1c]": 0,
+          "Secondary mirror spider [7a431c7bc08e]": 0,
+          "Primary mirror retaining ring [9efcda7f767b]": 0,
+          "Instrument mounting bench [33e50be489d3]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Primary mirror / reflective_face",
@@ -347,13 +373,15 @@
         "tir": 0,
         "mechanical_blocked": 212,
         "mechanical_by_component": {
-          "Central baffle [591374001eba]": 0,
-          "Outer telescope tube [4f274ce7dff4]": 0,
-          "Internal stray-light vane stack [f5fc393de5a7]": 176,
-          "Secondary mirror spider [6e84c350bb6e]": 36,
-          "Primary mirror retaining ring [55f215d68fa6]": 0,
-          "Instrument mounting bench [b9212d5e2413]": 0
-        }
+          "Central baffle [c20375d058e4]": 0,
+          "Outer telescope tube [c3d6dc06efc0]": 0,
+          "Internal stray-light vane stack [9722000d7d1c]": 176,
+          "Secondary mirror spider [7a431c7bc08e]": 36,
+          "Primary mirror retaining ring [9efcda7f767b]": 0,
+          "Instrument mounting bench [33e50be489d3]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Secondary mirror / reflective_face",
@@ -363,13 +391,15 @@
         "tir": 0,
         "mechanical_blocked": 36,
         "mechanical_by_component": {
-          "Central baffle [591374001eba]": 36,
-          "Outer telescope tube [4f274ce7dff4]": 0,
-          "Internal stray-light vane stack [f5fc393de5a7]": 0,
-          "Secondary mirror spider [6e84c350bb6e]": 0,
-          "Primary mirror retaining ring [55f215d68fa6]": 0,
-          "Instrument mounting bench [b9212d5e2413]": 0
-        }
+          "Central baffle [c20375d058e4]": 36,
+          "Outer telescope tube [c3d6dc06efc0]": 0,
+          "Internal stray-light vane stack [9722000d7d1c]": 0,
+          "Secondary mirror spider [7a431c7bc08e]": 0,
+          "Primary mirror retaining ring [9efcda7f767b]": 0,
+          "Instrument mounting bench [33e50be489d3]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       },
       {
         "surface": "Final focal plane / detector",
@@ -379,13 +409,15 @@
         "tir": 0,
         "mechanical_blocked": 0,
         "mechanical_by_component": {
-          "Central baffle [591374001eba]": 0,
-          "Outer telescope tube [4f274ce7dff4]": 0,
-          "Internal stray-light vane stack [f5fc393de5a7]": 0,
-          "Secondary mirror spider [6e84c350bb6e]": 0,
-          "Primary mirror retaining ring [55f215d68fa6]": 0,
-          "Instrument mounting bench [b9212d5e2413]": 0
-        }
+          "Central baffle [c20375d058e4]": 0,
+          "Outer telescope tube [c3d6dc06efc0]": 0,
+          "Internal stray-light vane stack [9722000d7d1c]": 0,
+          "Secondary mirror spider [7a431c7bc08e]": 0,
+          "Primary mirror retaining ring [9efcda7f767b]": 0,
+          "Instrument mounting bench [33e50be489d3]": 0
+        },
+        "mirror_blocked": 0,
+        "mirror_by_surface": {}
       }
     ],
     "qualification": "nominal on-axis reference",
@@ -412,41 +444,78 @@
         "survivors": 797,
         "miss": 0,
         "aperture": 0,
-        "tir": 0
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {},
+        "mirror_blocked": 0,
+        "mirror_by_surface": {
+          "Mirror crossing: Parabolic primary / reflective_face [a3b02751a47c]": 0,
+          "Mirror crossing: First fold / reflective_face [a63b3b5d195c]": 0,
+          "Mirror crossing: Second fold / reflective_face [7daaeda01d39]": 0
+        }
       },
       {
         "surface": "Parabolic primary / reflective_face",
         "survivors": 797,
         "miss": 0,
         "aperture": 0,
-        "tir": 0
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {},
+        "mirror_blocked": 0,
+        "mirror_by_surface": {
+          "Mirror crossing: First fold / reflective_face [a63b3b5d195c]": 0,
+          "Mirror crossing: Second fold / reflective_face [7daaeda01d39]": 0
+        }
       },
       {
         "surface": "First fold / reflective_face",
         "survivors": 797,
         "miss": 0,
         "aperture": 0,
-        "tir": 0
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {},
+        "mirror_blocked": 0,
+        "mirror_by_surface": {
+          "Mirror crossing: Parabolic primary / reflective_face [a3b02751a47c]": 0,
+          "Mirror crossing: Second fold / reflective_face [7daaeda01d39]": 0
+        }
       },
       {
         "surface": "Second fold / reflective_face",
         "survivors": 797,
         "miss": 0,
         "aperture": 0,
-        "tir": 0
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {},
+        "mirror_blocked": 0,
+        "mirror_by_surface": {
+          "Mirror crossing: Parabolic primary / reflective_face [a3b02751a47c]": 0,
+          "Mirror crossing: First fold / reflective_face [a63b3b5d195c]": 0
+        }
       },
       {
         "surface": "Focal plane / detector",
         "survivors": 797,
         "miss": 0,
         "aperture": 0,
-        "tir": 0
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {},
+        "mirror_blocked": 0,
+        "mirror_by_surface": {
+          "Mirror crossing: Parabolic primary / reflective_face [a3b02751a47c]": 0,
+          "Mirror crossing: First fold / reflective_face [a63b3b5d195c]": 0,
+          "Mirror crossing: Second fold / reflective_face [7daaeda01d39]": 0
+        }
       }
     ],
     "qualification": "nominal on-axis reference",
     "status": "computed",
-    "rms_spot_um": 5.333403765136515e-06,
-    "wavefront_rms_waves": 1.0318505334854331e-07,
+    "rms_spot_um": 7.2238284942836955e-06,
+    "wavefront_rms_waves": 1.438549837484949e-07,
     "surviving_rays": 797,
     "warnings": [
       "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
@@ -460,56 +529,91 @@
     "path": "saved",
     "wavelength_um": 0.55,
     "pupil_samples": 33,
-    "detector_clear_fraction": 0.24968632371392724,
+    "detector_clear_fraction": 1.0,
     "stages": [
       {
         "surface": "Entrance aperture / aperture",
         "survivors": 797,
         "miss": 0,
         "aperture": 0,
-        "tir": 0
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {},
+        "mirror_blocked": 0,
+        "mirror_by_surface": {
+          "Mirror crossing: M1 primary / reflective_face [0322cecf4886]": 0,
+          "Mirror crossing: M2 secondary / reflective_face [9a37fb2d7d40]": 0,
+          "Mirror crossing: M3 tertiary / reflective_face [78db967b04d6]": 0
+        }
       },
       {
-        "surface": "Parabolic primary / reflective_face",
+        "surface": "M1 primary / reflective_face",
         "survivors": 797,
         "miss": 0,
         "aperture": 0,
-        "tir": 0
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {},
+        "mirror_blocked": 0,
+        "mirror_by_surface": {
+          "Mirror crossing: M2 secondary / reflective_face [9a37fb2d7d40]": 0,
+          "Mirror crossing: M3 tertiary / reflective_face [78db967b04d6]": 0
+        }
       },
       {
-        "surface": "Secondary mirror (placeholder) / reflective_face",
+        "surface": "M2 secondary / reflective_face",
         "survivors": 797,
         "miss": 0,
         "aperture": 0,
-        "tir": 0
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {},
+        "mirror_blocked": 0,
+        "mirror_by_surface": {
+          "Mirror crossing: M1 primary / reflective_face [0322cecf4886]": 0,
+          "Mirror crossing: M3 tertiary / reflective_face [78db967b04d6]": 0
+        }
       },
       {
-        "surface": "Tertiary mirror (placeholder) / reflective_face",
+        "surface": "M3 tertiary / reflective_face",
         "survivors": 797,
         "miss": 0,
         "aperture": 0,
-        "tir": 0
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {},
+        "mirror_blocked": 0,
+        "mirror_by_surface": {
+          "Mirror crossing: M1 primary / reflective_face [0322cecf4886]": 0,
+          "Mirror crossing: M2 secondary / reflective_face [9a37fb2d7d40]": 0
+        }
       },
       {
         "surface": "Focal plane / detector",
         "survivors": 797,
         "miss": 0,
         "aperture": 0,
-        "tir": 0
+        "tir": 0,
+        "mechanical_blocked": 0,
+        "mechanical_by_component": {},
+        "mirror_blocked": 0,
+        "mirror_by_surface": {
+          "Mirror crossing: M1 primary / reflective_face [0322cecf4886]": 0,
+          "Mirror crossing: M2 secondary / reflective_face [9a37fb2d7d40]": 0,
+          "Mirror crossing: M3 tertiary / reflective_face [78db967b04d6]": 0
+        }
       }
     ],
     "qualification": "traceable; not qualified",
     "status": "computed",
-    "rms_spot_um": 15098.256679551956,
-    "wavefront_rms_waves": 460.0697823642552,
+    "rms_spot_um": 15.236083997222888,
+    "wavefront_rms_waves": 0.5204836246495513,
     "surviving_rays": 797,
     "warnings": [
       "Scalar near-focus Fourier approximation using a ray-sampled exit plane; not a full vector/Huygens propagation.",
       "Supported mechanical volumes and tessellated CAD surfaces block ray segments unless excluded; ghosts and stray light are not traced. Pupil diffraction is approximate.",
       "Ideal reflection/transmission amplitudes; no polarization, coating phase, absorption, or calibrated irradiance.",
       "PSF intensity normalized to unit sum; PRF normalized within its finite crop. Geometric pupil fraction is not radiometric throughput.",
-      "24.97% of geometrical focal-plane hits are inside the detector clear diameter; the PSF/PRF remain local unbounded-plane responses.",
-      "Non-negligible exit angle or NA: compare against independent diffraction solver before interpreting PSF.",
       "Pupil phase changes by >0.25 wave per ray sample; increase pupil sampling and verify convergence."
     ]
   }
